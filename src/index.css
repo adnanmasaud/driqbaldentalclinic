@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal-primary: #087e8b;
+  --color-teal-dark: #06636e;
+  --color-teal-deep: #054d56;
+  --color-aqua-soft: #b8e8e8;
+  --color-aqua-mist: #f2fafa;
+  --color-mint-accent: #78dcc4;
+  --color-charcoal-navy: #20343d;
+  --color-slate-muted: #718096;
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-charcoal-navy);
+    background-color: #ffffff;
+    scroll-padding-top: 84px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+@keyframes subtle-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+.animate-subtle-drift {
+  animation: subtle-drift 7s ease-in-out infinite;
+}
+
+.reviews-snap-track {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  touch-action: pan-x pan-y;
+}
+
+.reviews-snap-track::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-subtle-drift {
+    animation: none;
+  }
+}

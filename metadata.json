@@ -1,0 +1,6 @@
+{
+  "name": "BrightSmile Dental Care",
+  "description": "One-page website for BrightSmile Dental Care in Gulshan-e-Iqbal, Karachi, featuring Dr. Javaid Iqbal, dental services, gallery, and WhatsApp appointment requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
